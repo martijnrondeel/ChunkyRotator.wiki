@@ -44,7 +44,9 @@ git clone https://github.com/Martyn96/ChunkyRotator
 ```
 (or download the [.zip](https://github.com/Martyn96/ChunkyRotator/archive/master.zip))
 
-Then open your system's command prompt and navigate to the folder containing ChunkyRotator.py. ChunkyRotator has a built-in help function to see which parameters it needs, simply run: `python ChunkyRotator.py -h`
+Then open your system's command prompt and navigate to the folder containing ChunkyRotator.py. In this folder you will need to put the launcher of Chunky too. The launcher only version can be downloaded [here](http://chunkyupdate.llbit.se/ChunkyLauncher.jar).
+
+ChunkyRotator has a built-in help function to see which parameters it needs, simply run: `python ChunkyRotator.py -h`
 
 The two parameters ChunkyRotator requires are:
 ```
