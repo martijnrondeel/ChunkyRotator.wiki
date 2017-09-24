@@ -40,7 +40,7 @@ If your settings and scene look good give it a name you can remember and press s
 
 Clone the repository:
 ```
-git clone https://github.com/Martyn96/ChunkyRotator
+git clone https://github.com/martijnrondeel/ChunkyRotator
 ```
 (or download the [.zip](https://github.com/Martyn96/ChunkyRotator/archive/master.zip))
 
